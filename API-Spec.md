@@ -11,7 +11,8 @@ produces:
 paths:
   /projects:
     get:
-
+      security:
+        - token: []
       responses:
         200:
           description: Projects the current session has access to
@@ -31,6 +32,8 @@ paths:
 
   /reports:
     get:
+      security:
+        - token: []
       summary: Reports
       parameters:
         - name: bucket
@@ -74,7 +77,11 @@ paths:
           description: Unexpected error
           schema:
             $ref: '#/definitions/Error'
-
+securityDefinitions:
+  token:
+    type: apiKey
+    in: header
+    name: authorization
 definitions:
   Report:
     type: object
