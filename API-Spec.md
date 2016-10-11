@@ -1,3 +1,4 @@
+Copy the contents into http://editor.swagger.io/
 
 ```yaml
 swagger: '2.0'
