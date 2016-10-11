@@ -58,7 +58,9 @@ paths:
           required: true
           type: string
         - name: projects
-          description: A comma separated string that contains an array of project ids
+          in: query
+          required: false
+          description: A comma separated string that contains an array of project ids. Returns report with all projects if empty
           type: array
           items:
             type: string
