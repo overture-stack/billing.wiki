@@ -38,7 +38,7 @@ paths:
       parameters:
         - name: bucket
           in: query
-          description: Determines how data gets bucketed across the time dimension.
+          description: Determines how data gets bucketed across time.
           required: false
           default: monthly
           type: string
