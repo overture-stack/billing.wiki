@@ -1,7 +1,5 @@
 
 ```yaml
-# this is an example of the Uber API
-# as a demonstration of an API spec in YAML
 swagger: '2.0'
 info:
   title: Billing UI
@@ -63,6 +61,10 @@ paths:
       responses:
         200:
           description: Returns the report
+          headers:
+            authorization:
+              description: A fresh authorization token
+              type: string
           schema:
             type: array
             items:
@@ -120,4 +122,5 @@ definitions:
         type: string
       fields:
         type: string
+
 ```
