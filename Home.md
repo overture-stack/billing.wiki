@@ -1,1 +1,1 @@
-Welcome to the billing wiki!
+https://wiki.oicr.on.ca/display/Collabor/Cost+Sharing+Mockup
