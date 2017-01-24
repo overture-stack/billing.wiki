@@ -6,4 +6,5 @@
 - [ ] When in "Yearly" Grouping, "Start" and "End" should change to input/dropdown with years ("2015", "2016") (est. 1h)
 - [ ] Should we add a chart to group on projects/users? (currently only grouped via cpu, volume, image) (est. 1 day)  
 - [ ] Should we add the option to view as bar charts? (est. 0.5 day)  
+- [ ] A table view with monthly total costs may be useful (est. 0.5 day)
 - [ ] Do we want to add analytics? See which period grouping users prefer, which columns are most sorted on, which table grouping most people use. (est. 2h) 
