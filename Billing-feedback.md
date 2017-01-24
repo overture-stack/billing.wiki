@@ -8,3 +8,4 @@
 - [ ] Should we add the option to view as bar charts? (est. 0.5 day)  
 - [ ] A table view with monthly total costs may be useful (est. 0.5 day)
 - [ ] Do we want to add analytics? See which period grouping users prefer, which columns are most sorted on, which table grouping most people use. (est. 2h) 
+- [ ] As this is in some way connected to UofT, does that mean we need to follow their usability guidelines?
