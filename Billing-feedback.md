@@ -12,3 +12,4 @@
 - [ ] Needs better feedback to user that requests are in flight and waiting for responses. 
 - [ ] Generate (monthly?) invoices? (est. 2 days)
 - [ ] Alert when reach financial threshold
+- [ ] Rename "Billing Report" to "Usage Report"
