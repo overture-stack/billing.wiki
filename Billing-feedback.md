@@ -11,3 +11,4 @@
 - [ ] As this is in some way connected to UofT, does that mean we need to follow their usability guidelines?
 - [ ] Needs better feedback to user that requests are in flight and waiting for responses. 
 - [ ] Generate (monthly?) invoices? (est. 2 days)
+- [ ] Alert when reach financial threshold
